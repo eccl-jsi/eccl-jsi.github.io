@@ -1,7 +1,7 @@
 - name: Blaž Alič
   photo: Blaz.jpg
   duration: Left in November 2019
-  info: Lab Co-Founder, Now at Lek d.d.
+  info: Lab Co-Founder, Now at Gedeon Richter
   email:
   number_educ: 2
   education1: Ph.D. in Organometallic Chemistry, Jožef Stefan International Postgraduate School, Slovenia
@@ -30,8 +30,9 @@
   education2: Master's Degree in Chemistry, Faculty of Chemistry and Chemical Technology, University of Ljubljana, Slovenia
 
 - name: Ana Siljanovska
+  duration: 2025–2026
   photo: Ana.jpg
-  info: 2025–2026
+  info: Researcher, Now at Novartis
   email:
   ID: <a href='https://orcid.org/0000-0003-3428-2141'>ORCID</a>
   number_educ: 2 
@@ -61,7 +62,7 @@
 - name: Miha Virant
   duration: 2022–2026
   photo: Miha.jpg
-  info: Research Associate
+  info: Research Associate, Now at Sandoz
   email: 
   ID: <a href='https://orcid.org/0000-0002-5919-3631'>ORCID</a>, <a href='https://scholar.google.si/citations?user=3pPlzXUAAAAJ'>Google Scholar</a>
   number_educ: 2
